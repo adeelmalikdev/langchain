@@ -1,0 +1,15 @@
+.env
+.env.local
+.env.*.local
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+.ipynb_checkpoints/
+.vscode/
+*.sqlite
+*.db
+.idea/
+coverage/
